@@ -2,13 +2,13 @@
 /*This name will represent title in auto generated mail*/
 define('NAME', 'Test Clinic');
 /*Domain name like www.yourdomain.com*/
-define('URL', 'http://localhost/klinikal/');
+define('URL', 'http://localhost/');
 define('URL_ADMIN', URL.'admin/');
 
 
 /*Application Address*/
 define('DIR_ROUTE', 'index.php?route=');
-define('DIR', '/home/momo/Downloads/Klinikal v3.0/Upload/');
+define('DIR', '/home/momo/Downloads/PrimeCare/Upload/');
 define('DIR_ADMIN', DIR.'admin/');
 define('DIR_APP', DIR.'app/');
 define('DIR_BUILDER', DIR.'builder/');
