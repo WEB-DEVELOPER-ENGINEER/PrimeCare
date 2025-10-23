@@ -124,7 +124,7 @@
                                         <div class="menu-dropdown-head pb-3">
                                             <div class="tbl-cell">
                                                 <?php if (file_exists('../public/uploads/'.$common['user']['picture']) && !empty($common['user']['picture'])) { ?>
-                                                    <img src="<?php echo '../public/uploads/'.$common['user']['picture']; ?>" alt="Klinikal">
+                                                    <img src="<?php echo '../public/uploads/'.$common['user']['picture']; ?>" alt="PrimeCare">
                                                 <?php } else { ?>
                                                     <i class="ti-user"></i>
                                                 <?php } ?>

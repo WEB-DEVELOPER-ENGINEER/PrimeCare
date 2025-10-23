@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-  <title>Your password has been reset for Klinikal</title>
+  <title>Your password has been reset for PrimeCare</title>
 </head>
 
 <body style="width: 100%!important; margin: 0; padding: 0; background-color: #F8F8F8;">
