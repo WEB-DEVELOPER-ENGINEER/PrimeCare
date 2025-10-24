@@ -152,11 +152,11 @@
                         </div>
                         <div class="customization-color-checkbox">
                             <input type="radio" name="header-color" id="light-sidebar-secondary" value="page-hdr-colored bg-secondary" <?php if ($result['header_color'] == "page-hdr-colored bg-secondary") { echo "checked"; } ?>>
-                            <label for="light-sidebar-secondary" style="background-color: #282a3c"><i class="fas fa-check"></i></label>
+                            <label for="light-sidebar-secondary" style="background-color: #14141A"><i class="fas fa-check"></i></label>
                         </div>
                         <div class="customization-color-checkbox">
                             <input type="radio" name="header-color" id="light-sidebar-warning" value="page-hdr-colored bg-warning" <?php if ($result['header_color'] == "page-hdr-colored bg-warning") { echo "checked"; } ?>>
-                            <label for="light-sidebar-warning" style="background-color: #fec107"><i class="fas fa-check"></i></label>
+                            <label for="light-sidebar-warning" style="background-color: #CEFF1C"><i class="fas fa-check"></i></label>
                         </div>
                         <div class="customization-color-checkbox">
                             <input type="radio" name="header-color" id="light-sidebar-danger" value="page-hdr-colored bg-danger" <?php if ($result['header_color'] == "page-hdr-colored bg-danger") { echo "checked"; } ?>>
@@ -187,11 +187,11 @@
                         </div>
                         <div class="customization-color-checkbox">
                             <input type="radio" value="page-hdr-colored page-hdr-gradient bg-secondary" name="header-color" id="light-gr-sidebar-secondary" <?php if ($result['header_color'] == "page-hdr-colored page-hdr-gradient bg-secondary") { echo "checked"; } ?>>
-                            <label for="light-gr-sidebar-secondary" style="background-color: #282a3c"><i class="fas fa-check"></i></label>
+                            <label for="light-gr-sidebar-secondary" style="background-color: #14141A"><i class="fas fa-check"></i></label>
                         </div>
                         <div class="customization-color-checkbox">
                             <input type="radio" value="page-hdr-colored page-hdr-gradient bg-warning" name="header-color" id="light-gr-sidebar-warning" <?php if ($result['header_color'] == "page-hdr-colored page-hdr-gradient bg-warning") { echo "checked"; } ?>>
-                            <label for="light-gr-sidebar-warning" style="background-color: #fec107"><i class="fas fa-check"></i></label>
+                            <label for="light-gr-sidebar-warning" style="background-color: #CEFF1C"><i class="fas fa-check"></i></label>
                         </div>
                         <div class="customization-color-checkbox">
                             <input type="radio" value="page-hdr-colored page-hdr-gradient bg-danger" name="header-color" id="light-gr-sidebar-danger" <?php if ($result['header_color'] == "page-hdr-colored page-hdr-gradient bg-danger") { echo "checked"; } ?>>

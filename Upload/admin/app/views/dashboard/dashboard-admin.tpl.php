@@ -803,7 +803,7 @@
     //Request count chart
     ctx = document.getElementById("request-chart").getContext("2d")
     gradient = ctx.createLinearGradient(0, 0, 0, 240);
-    gradient.addColorStop(0, Chart.helpers.color('#fec107').alpha(1).rgbString());
+    gradient.addColorStop(0, Chart.helpers.color('#CEFF1C').alpha(1).rgbString());
     gradient.addColorStop(1, Chart.helpers.color('#f2feff').alpha(.2).rgbString());
     new Chart(ctx, {
         type: 'line',
@@ -813,11 +813,11 @@
                 fill: true,
                 label: "Request",
                 backgroundColor: gradient,
-                borderColor: '#fec107',
+                borderColor: '#CEFF1C',
                 steppedLine: true,
                 pointBackgroundColor: Chart.helpers.color('#ffffff').alpha(0).rgbString(),
                 pointBorderColor: Chart.helpers.color('#ffffff').alpha(0).rgbString(),
-                pointHoverBackgroundColor: "#fec107",
+                pointHoverBackgroundColor: "#CEFF1C",
                 pointHoverBorderColor: Chart.helpers.color('#000000').alpha(0.2).rgbString(),
 
                 data: <?php echo $chart_appointment['value']; ?>
